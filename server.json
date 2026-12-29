@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.getcrawlcart/ai-shopping-audit",
+  "description": "Free raw-HTML AI Shopping & Google AI Mode Checkout schema auditor for Shopify & WooCommerce.",
+  "version": "1.0.0",
+  "websiteUrl": "https://getcrawlcart.com/mcp-docs",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://getcrawlcart.com/mcp"
+    }
+  ]
+}
